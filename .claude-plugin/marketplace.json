@@ -1,0 +1,49 @@
+{
+  "name": "claude-guards",
+  "owner": {
+    "name": "LeonTab-3"
+  },
+  "description": "Small guard plugins for Claude Code.",
+  "plugins": [
+    {
+      "name": "usage-brake",
+      "source": {
+        "source": "github",
+        "repo": "LeonTab-3/usage-brake"
+      },
+      "description": "Saves your Claude Code usage limit: caps subagents per prompt and blocks reading huge or generated files in full."
+    },
+    {
+      "name": "loop-breaker",
+      "source": {
+        "source": "github",
+        "repo": "LeonTab-3/loop-breaker"
+      },
+      "description": "Stops Claude Code from re-running the same failing command over and over."
+    },
+    {
+      "name": "no-stubs",
+      "source": {
+        "source": "github",
+        "repo": "LeonTab-3/no-stubs"
+      },
+      "description": "Blocks Claude from replacing real code with '// ... rest of code unchanged' placeholders."
+    },
+    {
+      "name": "env-drift",
+      "source": {
+        "source": "github",
+        "repo": "LeonTab-3/env-drift"
+      },
+      "description": "Warns when Claude adds an environment variable that is missing from .env.example."
+    },
+    {
+      "name": "paper-guard",
+      "source": {
+        "source": "github",
+        "repo": "LeonTab-3/paper-guard"
+      },
+      "description": "Catches Minecraft Paper/Spigot threading mistakes right after Claude writes the Java code."
+    }
+  ]
+}
